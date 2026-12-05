@@ -1,0 +1,14 @@
+build/
+dxgi.dll
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+test/skip_ring
+test/ini_roundtrip
+test/age_guard
+test/keynames
+test/*.exe
+vi-firstperson.ini
+vi-firstperson.log
