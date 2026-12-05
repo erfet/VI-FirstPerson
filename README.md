@@ -1,7 +1,12 @@
 # VI-FirstPerson
 
-A `dxgi.dll` proxy that switches on GTA VI's own first-person camera and widens
-the field of view, on PC runtimes that run the Xbox Series build.
+![VI-FirstPerson](banner.png)
+
+**First person and an adjustable field of view for GTA VI on PC.** A `dxgi.dll`
+proxy, so it does not care which runtime loads the game.
+
+- Confirmed on **Darner** (a VIctory-NVIDIA fork) and on **cnf / larp**
+- Game build: Xbox Series **v1.0.2.1** only
 
 The first-person camera is not added by this mod. It is already in the game, and
 on a console build it only turns up by accident. All this does is ask for it, and
@@ -23,7 +28,7 @@ care which runtime loads the title.
 | | |
 |---|---|
 | Game build | Xbox Series **v1.0.2.1** — PE timestamp `1794606036`, image size `0x0B06D000` |
-| Runtimes | tested on **Darner** (a VIctory-NVIDIA fork) and **cnf / larp**; nothing in it is specific to either |
+| Runtimes | tested on **Darner** (a VIctory-NVIDIA fork) and **cnf / larp**; nothing in it is specific to either, so others that load the same build have a fair chance. If you try one, say how it went |
 | Windows | 64-bit, with `dxgi.dll` loadable from the game folder |
 
 The build is checked before anything is patched. On any other build the dll
